@@ -14,11 +14,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FY 2024 PBB Document Monitoring Dashboard | Partido State University",
+  title: "PBB Document Monitoring Dashboard | Partido State University",
   description:
     "Centralized document submission and eligibility monitoring dashboard for Partido State University's FY 2024 Performance-Based Bonus application.",
   openGraph: {
-    title: "FY 2024 PBB Document Monitoring Dashboard | Partido State University",
+    title: "PBB Document Monitoring Dashboard | Partido State University",
     description:
       "Centralized document submission and eligibility monitoring dashboard for Partido State University's FY 2024 Performance-Based Bonus application.",
     type: "website",

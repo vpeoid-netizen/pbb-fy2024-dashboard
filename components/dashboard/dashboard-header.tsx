@@ -23,7 +23,7 @@ export function DashboardHeader() {
               Partido State University
             </p>
             <h1 className="mt-1 text-2xl font-bold text-navy dark:text-white md:text-3xl">
-              FY 2024 Performance-Based Bonus
+              Performance-Based Bonus
             </h1>
             <p className="mt-1 max-w-3xl text-sm text-slate-600 dark:text-slate-300 md:text-base">
               Document Submission and Monitoring Dashboard
