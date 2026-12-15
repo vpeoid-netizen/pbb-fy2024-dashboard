@@ -6,6 +6,7 @@ import { DashboardControls } from "@/components/dashboard/dashboard-controls";
 import { DashboardFooter } from "@/components/dashboard/footer";
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
 import { EligibilityCalculator } from "@/components/dashboard/eligibility-calculator";
+import { EligibilityCongratulations } from "@/components/dashboard/eligibility-congratulations";
 import { MonitoringSummaryCard } from "@/components/dashboard/monitoring-summary";
 import { UploadDeadlineReminder } from "@/components/dashboard/upload-deadline-reminder";
 import { PrintReport } from "@/components/dashboard/print-report";
@@ -87,6 +88,7 @@ export function DashboardPageClient() {
         <DashboardFooter />
       </div>
 
+      <EligibilityCongratulations />
       <PrintReport data={data} />
       <UpdaterNameDialog
         open={dialogOpen}
